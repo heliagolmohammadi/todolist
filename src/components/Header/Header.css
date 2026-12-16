@@ -1,0 +1,45 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 27px;            /* ارتفاع حدسی، حدود ۵۸px */
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;                      /* حدسی */
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  background: var(--brand);
+}
+
+.brand-name {
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 23px;
+  color: var(--text);
+}
+
+.date-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  border-radius: 24px;
+  background: var(--date-bg);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 17px;
+  color: var(--date-text);
+}

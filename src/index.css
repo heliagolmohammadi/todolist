@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+:root {
+  --purple-1: #2e213f;
+  --purple-2: #49325e;
+  --peach: #ffc69f;
+
+  --text: #292139;
+  --muted: #635973;        /* رنگ زمان تسک */
+  --brand: #342449;        /* لوگو و دکمه‌ی Add task */
+  --border: #e8e0ec;       /* border کارت‌ها */
+  --done-bg: #f2ecf6;      /* کارت Completed */
+  --count-bg: #efe7f4;     /* پیل عدد کنار To do */
+  --count-text: #5e4277;
+  --check-border: #aa9ab8; /* دایره‌ی چک‌باکس */
+
+  --date-bg: #f1eaf6;
+  --date-text: #5a486c;
+  --date-icon: #695683;
+
+  --tag-design-bg: #f3e7ff;   --tag-design-text: #683e8a;
+  --tag-work-bg: #e6effc;     --tag-work-text: #315687;
+  --tag-personal-bg: #e6f3e9; --tag-personal-text: #326044;
+
+  --page-bg: #faf8fc;      /* حدسی */
+
+  --font-title: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--page-bg);
+  font-family: var(--font-body);
+  color: var(--text);
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}

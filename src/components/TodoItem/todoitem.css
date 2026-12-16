@@ -1,0 +1,101 @@
+.todo-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 65px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.todo-item.done {
+  background: var(--done-bg);
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 1px solid var(--check-border);
+  border-radius: 10px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.done .checkbox {
+  border-color: var(--count-text); /* رنگ دایره‌ی تیک‌خورده حدسی است */
+  background: var(--count-text);
+}
+
+.todo-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.todo-title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--text);
+}
+
+.done .todo-title {
+  text-decoration: line-through;
+  color: var(--muted);       /* رنگ متن خط‌خورده حدسی است */
+}
+
+.todo-time {
+  margin: 0;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--muted);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.tag-design   { background: var(--tag-design-bg);   color: var(--tag-design-text); }
+.tag-work     { background: var(--tag-work-bg);     color: var(--tag-work-text); }
+.tag-personal { background: var(--tag-personal-bg); color: var(--tag-personal-text); }
+
+
+.delete-btn {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--muted);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.todo-item:hover .delete-btn {
+  opacity: 1;
+}
