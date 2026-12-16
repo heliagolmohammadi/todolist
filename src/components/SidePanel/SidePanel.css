@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap");
+
+.side-panel {
+  box-sizing: border-box;
+  width: 246px;
+  min-height: 405px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 19px;
+  background: linear-gradient(105deg, #312043 0%, #4b315f 100%);
+  color: #fdf9fc;
+  font-family: "Inter", system-ui, sans-serif;
+  text-align: left;
+  flex-shrink: 0;
+  gap: 16px;
+}
+
+.side-panel__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.side-panel__eyebrow {
+  margin: 0;
+  color: #ffc9a3;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  line-height: 14px;
+}
+
+.side-panel .side-panel__title {
+  margin: 0;
+  color: inherit;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 43px;
+  line-height: 46px;
+  letter-spacing: -1.3px;
+  font-weight: 700;
+}
+
+.side-panel__subtitle {
+  margin: 0;
+  color: #e9deef;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+.side-panel__art {
+  display: block;
+  width: 184.8px;
+  margin: 0 auto;
+  height: 78.32px;
+  flex-shrink: 0;
+}
